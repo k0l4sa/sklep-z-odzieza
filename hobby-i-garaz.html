@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobby i Garaż – Koszulki dla Taty Pasjonata | Dom i Duma</title>
+    <meta name="description"
+        content="Kolekcja Hobby i Garaż od Dom i Duma – koszulki i bluzy dla ojców pasjonatów motoryzacji, wędkarstwa, grilla i majsterkowania. Premium nadruk, BLIK, szybka realizacja." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --dd-navy: #0F1E2E;
+            --dd-ecru: #F4F1EA;
+            --dd-carmine: #C1121F;
+            --dd-steel: #6F7A85;
+            --dd-brass: #D4A017;
+        }
+
+        .dd {
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--dd-navy);
+        }
+
+        .dd-coll-hero {
+            background: var(--dd-navy);
+            padding: 72px 24px 56px;
+            text-align: center;
+        }
+
+        .dd-coll-hero__num {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--dd-brass);
+            border: 1px solid rgba(212, 160, 23, 0.35);
+            padding: 5px 14px;
+            border-radius: 2px;
+            margin-bottom: 20px;
+        }
+
+        .dd-coll-hero h1 {
+            font-size: clamp(26px, 4vw, 46px);
+            font-weight: 800;
+            color: #fff;
+            max-width: 620px;
+            margin: 0 auto 16px;
+        }
+
+        .dd-coll-hero p {
+            font-size: 16px;
+            color: rgba(244, 241, 234, 0.78);
+            max-width: 480px;
+            margin: 0 auto;
+            line-height: 1.72;
+        }
+
+        .dd-intro {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 56px 24px 32px;
+        }
+
+        .dd-intro h2 {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .dd-intro p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .dd-match {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin: 24px 0 0;
+        }
+
+        .dd-match li {
+            background: #fff;
+            border-radius: 6px;
+            padding: 13px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            border-left: 3px solid var(--dd-brass);
+        }
+
+        .dd-products {
+            background: #fff;
+            padding: 56px 24px;
+        }
+
+        .dd-products h2 {
+            text-align: center;
+            font-size: clamp(20px, 3vw, 30px);
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .dd-sub {
+            text-align: center;
+            color: var(--dd-steel);
+            font-size: 15px;
+            margin-bottom: 36px;
+        }
+
+        .dd-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 18px;
+            max-width: 980px;
+            margin: 0 auto 36px;
+        }
+
+        .dd-card {
+            background: var(--dd-ecru);
+            border-radius: 6px;
+            padding: 24px 20px;
+            border: 1px solid #E4E0D8;
+            transition: box-shadow 0.2s;
+        }
+
+        .dd-card:hover {
+            box-shadow: 0 5px 18px rgba(15, 30, 46, 0.09);
+        }
+
+        .dd-card__cat {
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--dd-steel);
+            margin-bottom: 9px;
+        }
+
+        .dd-card__name {
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 11px;
+            min-height: 42px;
+        }
+
+        .dd-card__price {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--dd-carmine);
+            margin-bottom: 14px;
+        }
+
+        .dd-card__old {
+            font-size: 13px;
+            color: var(--dd-steel);
+            text-decoration: line-through;
+            margin-left: 6px;
+        }
+
+        .dd-btn {
+            display: inline-block;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: opacity 0.2s, background 0.2s;
+        }
+
+        .dd-btn--sm {
+            font-size: 12px;
+            padding: 10px 22px;
+            letter-spacing: 0.08em;
+        }
+
+        .dd-btn--navy {
+            background: var(--dd-navy);
+            color: var(--dd-ecru);
+        }
+
+        .dd-btn--navy:hover {
+            background: #1a2f44;
+        }
+
+        .dd-btn--red {
+            background: var(--dd-carmine);
+            color: #fff;
+            padding: 15px 36px;
+            font-size: 15px;
+        }
+
+        .dd-btn--red:hover {
+            opacity: 0.87;
+        }
+
+        .dd-cta-center {
+            text-align: center;
+        }
+
+        .dd-strip {
+            background: var(--dd-navy);
+            padding: 60px 24px;
+            text-align: center;
+        }
+
+        .dd-strip h2 {
+            font-size: clamp(18px, 2.8vw, 28px);
+            font-weight: 800;
+            color: var(--dd-ecru);
+            margin-bottom: 10px;
+        }
+
+        .dd-strip p {
+            color: rgba(244, 241, 234, 0.75);
+            font-size: 15px;
+            margin-bottom: 26px;
+        }
+
+        .dd-btn--brass {
+            background: var(--dd-brass);
+            color: var(--dd-navy);
+            padding: 14px 34px;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        @media (max-width: 768px) {
+            .dd-coll-hero {
+                padding: 52px 20px 40px;
+            }
+
+            .dd-intro {
+                padding: 40px 20px 24px;
+            }
+
+            .dd-intro p {
+                font-size: 15px;
+            }
+
+            .dd-match {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .dd-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+
+            .dd-card {
+                padding: 18px 14px;
+            }
+
+            .dd-card__name {
+                font-size: 14px;
+                min-height: unset;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .dd-match {
+                grid-template-columns: 1fr;
+            }
+
+            .dd-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ============================================================
+     DOM I DUMA – KOLEKCJA: HOBBY I GARAŻ
+     Shopify: Online Store → Pages lub Custom HTML
+     Link URL: /pages/hobby-i-garaz
+     ============================================================ -->
+    <div class="dd">
+
+        <section class="dd-coll-hero">
+            <p class="dd-coll-hero__num">Kolekcja · 02</p>
+            <h1>Hobby i Garaż</h1>
+            <p>Dla tatusiów, którzy odpoczywają aktywnie. Garaż, grill, wędka, majsterkowanie – mocny komunikat bez
+                przesady.</p>
+        </section>
+
+        <div class="dd-intro">
+            <h2>Dla ojców, których weekendowy plan zawsze ma tytuł i harmonogram</h2>
+            <p>Kolekcja <strong>Hobby i Garaż</strong> powstała dla taty, który swój odpoczynek traktuje z pełną powagą.
+                Garaż to nie miejsce – to stan umysłu. Wędka to nie hobby – to filozofia. Grill to nie sprzęt – to
+                rytuał.</p>
+            <p>Każdy wzór oddaje pasję bez przerysowania. Czytelny nadruk, dobrze skrojony krój i komunikat, który tata
+                rozumie bez tłumaczenia.</p>
+            <ul class="dd-match">
+                <li>🔧 Zna czasy kluczy na pamięć</li>
+                <li>🚗 W garażu spędza więcej czasu niż w salonie</li>
+                <li>🔥 Grill – jego forma medytacji</li>
+                <li>🎣 Wędkarstwo: jedyny sport, przy którym umie się wyłączyć</li>
+            </ul>
+        </div>
+
+        <section class="dd-products">
+            <h2>Bestsellery kolekcji</h2>
+            <p class="dd-sub">Sześć modeli, które trafiają w pasję najlepiej.</p>
+            <div class="dd-grid">
+                <div class="dd-card">
+                    <div class="dd-card__cat">Longsleeve</div>
+                    <div class="dd-card__name">Silnik, spokój, Polska droga</div>
+                    <div class="dd-card__price">79 zł <span class="dd-card__old">99 zł</span></div>
+                    <a href="/products/silnik-spokoj-polska-droga" class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Koszulka Klasyczna</div>
+                    <div class="dd-card__name">Tata + garaż = terapia narodowa</div>
+                    <div class="dd-card__price">59 zł <span class="dd-card__old">79 zł</span></div>
+                    <a href="/products/tata-garaz-terapia-narodowa" class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Koszulka Oversize</div>
+                    <div class="dd-card__name">Klucz 13 i mądrość pokoleń</div>
+                    <div class="dd-card__price">69 zł <span class="dd-card__old">89 zł</span></div>
+                    <a href="/products/klucz-13-i-madrosc-pokolen" class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Longsleeve</div>
+                    <div class="dd-card__name">Rano robota, wieczorem wędka, zawsze klasa</div>
+                    <div class="dd-card__price">79 zł <span class="dd-card__old">99 zł</span></div>
+                    <a href="/products/rano-robota-wieczorem-wedka-zawsze-klasa"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Longsleeve</div>
+                    <div class="dd-card__name">Grill to hobby, rodzina to paliwo</div>
+                    <div class="dd-card__price">79 zł <span class="dd-card__old">99 zł</span></div>
+                    <a href="/products/grill-to-hobby-rodzina-to-paliwo" class="dd-btn dd-btn--navy dd-btn--sm">Kup
+                        teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Bluza Hoodie</div>
+                    <div class="dd-card__name">Najlepsze rozmowy z tatą zaczynają się przy masce auta</div>
+                    <div class="dd-card__price">89 zł <span class="dd-card__old">109 zł</span></div>
+                    <a href="/products/najlepsze-rozmowy-z-tata-zaczynaja-sie-przy-masce-auta"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+            </div>
+            <div class="dd-cta-center">
+                <a href="/collections/hobby-i-garaz" class="dd-btn dd-btn--red">Zobacz całą kolekcję →</a>
+            </div>
+        </section>
+
+        <section class="dd-strip">
+            <h2>Realizacja Printful EU. Płatność BLIK, Przelewy24, karta.</h2>
+            <p>30 dni na zwrot bez pytań. Prezent bez ryzyka.</p>
+            <a href="/collections/bestsellers" class="dd-btn dd-btn--brass">Zamów teraz →</a>
+        </section>
+
+    </div>
+    <!-- END HOBBY I GARAŻ -->
+</body>
+
+</html>

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom i Duma – Prezenty dla Taty Premium | Koszulki i Bluzy z Nadrukiem</title>
+    <meta name="description"
+        content="Dom i Duma – kolekcje koszulek i bluz z premium nadrukiem dla ojców. Humor weekendowy, hobby, szacunek i patriotyzm. BLIK, Przelewy24, 30 dni na zwrot. Szybka realizacja Printful EU." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        /* ======================================================
+       DOM I DUMA – HOMEPAGE
+       Wklej zawartość <body> jako Custom HTML w Shopify
+       Theme: Horizon (lub Dawn)
+       ====================================================== */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --dd-navy: #0F1E2E;
+            --dd-ecru: #F4F1EA;
+            --dd-carmine: #C1121F;
+            --dd-steel: #6F7A85;
+            --dd-brass: #D4A017;
+            --dd-white: #ffffff;
+            --dd-border: #E4E0D8;
+        }
+
+        .dd {
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--dd-navy);
+        }
+
+        /* ── HERO ── */
+        .dd-hero {
+            background: var(--dd-navy);
+            padding: 88px 24px 72px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dd-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 65% 35%, rgba(193, 18, 31, 0.13) 0%, transparent 68%);
+            pointer-events: none;
+        }
+
+        .dd-hero__badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--dd-brass);
+            border: 1px solid rgba(212, 160, 23, 0.35);
+            padding: 6px 16px;
+            border-radius: 2px;
+            margin-bottom: 28px;
+        }
+
+        .dd-hero__title {
+            font-size: clamp(26px, 4.5vw, 54px);
+            font-weight: 800;
+            line-height: 1.12;
+            color: var(--dd-white);
+            max-width: 740px;
+            margin: 0 auto 22px;
+        }
+
+        .dd-hero__title em {
+            color: var(--dd-brass);
+            font-style: normal;
+        }
+
+        .dd-hero__sub {
+            font-size: clamp(14px, 1.8vw, 17px);
+            color: rgba(244, 241, 234, 0.80);
+            max-width: 540px;
+            margin: 0 auto 40px;
+            line-height: 1.75;
+        }
+
+        .dd-hero__cta {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ── BUTTONS ── */
+        .dd-btn {
+            display: inline-block;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 15px;
+            transition: opacity 0.2s, background 0.2s;
+            padding: 15px 36px;
+        }
+
+        .dd-btn--red {
+            background: var(--dd-carmine);
+            color: var(--dd-white);
+        }
+
+        .dd-btn--red:hover {
+            opacity: 0.87;
+        }
+
+        .dd-btn--ghost {
+            background: transparent;
+            color: var(--dd-ecru);
+            border: 2px solid rgba(244, 241, 234, 0.45);
+        }
+
+        .dd-btn--ghost:hover {
+            border-color: var(--dd-ecru);
+            background: rgba(244, 241, 234, 0.08);
+        }
+
+        .dd-btn--navy {
+            background: var(--dd-navy);
+            color: var(--dd-ecru);
+        }
+
+        .dd-btn--navy:hover {
+            background: #1a2f44;
+        }
+
+        .dd-btn--white {
+            background: var(--dd-white);
+            color: var(--dd-carmine);
+            font-weight: 800;
+        }
+
+        .dd-btn--white:hover {
+            opacity: 0.92;
+        }
+
+        .dd-btn--sm {
+            font-size: 12px;
+            padding: 10px 22px;
+            letter-spacing: 0.08em;
+        }
+
+        /* ── TRUST BAR ── */
+        .dd-trust {
+            background: var(--dd-ecru);
+            border-top: 3px solid var(--dd-brass);
+            padding: 20px 24px;
+        }
+
+        .dd-trust__inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .dd-trust__item {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--dd-navy);
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        /* ── SECTION UTILITIES ── */
+        .dd-section {
+            padding: 72px 24px;
+        }
+
+        .dd-section--white {
+            background: var(--dd-white);
+        }
+
+        .dd-section--ecru {
+            background: var(--dd-ecru);
+        }
+
+        .dd-section--navy {
+            background: var(--dd-navy);
+        }
+
+        .dd-section-head {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .dd-section-head h2 {
+            font-size: clamp(22px, 3.2vw, 36px);
+            font-weight: 800;
+            color: var(--dd-navy);
+            margin-bottom: 10px;
+        }
+
+        .dd-section-head p {
+            color: var(--dd-steel);
+            font-size: 15px;
+        }
+
+        .dd-section-head--light h2 {
+            color: var(--dd-ecru);
+        }
+
+        .dd-section-head--light p {
+            color: rgba(244, 241, 234, 0.65);
+        }
+
+        .dd-container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        /* ── VALUES ── */
+        .dd-values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .dd-val {
+            background: var(--dd-ecru);
+            padding: 28px 22px;
+            border-top: 3px solid var(--dd-brass);
+            border-radius: 2px;
+        }
+
+        .dd-val__icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .dd-val__label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--dd-navy);
+            margin-bottom: 7px;
+        }
+
+        .dd-val__desc {
+            font-size: 13px;
+            color: var(--dd-steel);
+            line-height: 1.55;
+        }
+
+        /* ── COLLECTION CARDS ── */
+        .dd-coll-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+
+        .dd-coll-card {
+            background: var(--dd-navy);
+            color: var(--dd-ecru);
+            border-radius: 8px;
+            padding: 40px 28px;
+            text-decoration: none;
+            display: block;
+            transition: transform 0.22s, box-shadow 0.22s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dd-coll-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--dd-brass);
+            transform: scaleX(0);
+            transition: transform 0.22s;
+            transform-origin: left;
+        }
+
+        .dd-coll-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(15, 30, 46, 0.22);
+        }
+
+        .dd-coll-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .dd-coll-card__num {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--dd-brass);
+            margin-bottom: 12px;
+        }
+
+        .dd-coll-card__title {
+            font-size: 21px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .dd-coll-card__desc {
+            font-size: 13px;
+            line-height: 1.65;
+            opacity: 0.78;
+            margin-bottom: 22px;
+        }
+
+        .dd-coll-card__link {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--dd-brass);
+            letter-spacing: 0.06em;
+        }
+
+        .dd-cta-center {
+            text-align: center;
+        }
+
+        /* ── PRODUCT CARDS ── */
+        .dd-prod-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+
+        .dd-prod-card {
+            background: var(--dd-white);
+            border-radius: 6px;
+            padding: 26px 22px;
+            border: 1px solid var(--dd-border);
+            transition: box-shadow 0.2s;
+        }
+
+        .dd-prod-card:hover {
+            box-shadow: 0 6px 20px rgba(15, 30, 46, 0.09);
+        }
+
+        .dd-prod-card__type {
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--dd-steel);
+            margin-bottom: 9px;
+        }
+
+        .dd-prod-card__name {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--dd-navy);
+            line-height: 1.4;
+            margin-bottom: 12px;
+            min-height: 42px;
+        }
+
+        .dd-prod-card__price {
+            font-size: 21px;
+            font-weight: 800;
+            color: var(--dd-carmine);
+            margin-bottom: 15px;
+        }
+
+        .dd-prod-card__old {
+            font-size: 13px;
+            color: var(--dd-steel);
+            text-decoration: line-through;
+            margin-left: 7px;
+        }
+
+        /* ── CTA STRIP ── */
+        .dd-cta {
+            background: var(--dd-carmine);
+            padding: 72px 24px;
+            text-align: center;
+        }
+
+        .dd-cta h2 {
+            font-size: clamp(20px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--dd-white);
+            margin-bottom: 12px;
+        }
+
+        .dd-cta p {
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 16px;
+            margin-bottom: 28px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .dd-hero {
+                padding: 60px 20px 52px;
+            }
+
+            .dd-hero__title {
+                font-size: 26px;
+            }
+
+            .dd-hero__sub {
+                font-size: 14px;
+            }
+
+            .dd-section {
+                padding: 52px 20px;
+            }
+
+            .dd-coll-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dd-prod-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+
+            .dd-prod-card {
+                padding: 20px 16px;
+            }
+
+            .dd-prod-card__name {
+                font-size: 14px;
+                min-height: unset;
+            }
+
+            .dd-coll-card {
+                padding: 28px 22px;
+            }
+
+            .dd-trust__inner {
+                gap: 14px;
+            }
+
+            .dd-trust__item {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .dd-btn {
+                padding: 13px 26px;
+                font-size: 14px;
+            }
+
+            .dd-hero__cta {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ============================================================
+     DOM I DUMA – HOMEPAGE CONTENT
+     Shopify: wklej zawartość <body> jako Custom HTML section
+     lub opublikuj jako stronę z motywem bez headera/footera
+     ============================================================ -->
+    <div class="dd">
+
+        <!-- HERO -->
+        <section class="dd-hero">
+            <p class="dd-hero__badge">Dom i Duma · Prezenty dla Taty</p>
+            <h1 class="dd-hero__title">Prezent dla taty, który wygląda <em>premium</em> i brzmi jak Wasza historia</h1>
+            <p class="dd-hero__sub">Kolekcje koszulek i bluz tworzone dla dorosłych dzieci, które chcą podarować ojcu
+                coś autentycznego – humor, szacunek, hobby i polski charakter. Bez kiczu.</p>
+            <div class="dd-hero__cta">
+                <a href="/collections/bestsellers" class="dd-btn dd-btn--red">Zobacz bestsellery →</a>
+                <a href="/collections/szacunek-i-patriotyzm" class="dd-btn dd-btn--ghost">Kolekcja Dzień Ojca</a>
+            </div>
+        </section>
+
+        <!-- TRUST BAR -->
+        <div class="dd-trust">
+            <div class="dd-trust__inner">
+                <span class="dd-trust__item">✦ Nadruk premium – Printful EU</span>
+                <span class="dd-trust__item">⚡ BLIK · Przelewy24 · Karty</span>
+                <span class="dd-trust__item">📦 Realizacja 2–5 dni roboczych</span>
+                <span class="dd-trust__item">↩ 30 dni na zwrot</span>
+                <span class="dd-trust__item">🇵🇱 Polska marka, polskie hasła</span>
+            </div>
+        </div>
+
+        <!-- VALUES -->
+        <section class="dd-section dd-section--white">
+            <div class="dd-container">
+                <div class="dd-values-grid">
+                    <div class="dd-val">
+                        <span class="dd-val__icon">✦</span>
+                        <div class="dd-val__label">Nadruki premium</div>
+                        <div class="dd-val__desc">Czytelna typografia, trwały druk, estetyka bez przerysowania na każdym
+                            kroju.</div>
+                    </div>
+                    <div class="dd-val">
+                        <span class="dd-val__icon">⚡</span>
+                        <div class="dd-val__label">BLIK · Przelewy24 · Karty</div>
+                        <div class="dd-val__desc">Szybka płatność, checkout mobilny, 100% bezpieczna transakcja.</div>
+                    </div>
+                    <div class="dd-val">
+                        <span class="dd-val__icon">📦</span>
+                        <div class="dd-val__label">Szybka realizacja</div>
+                        <div class="dd-val__desc">Produkcja 2–5 dni roboczych przez Printful EU. Dostawa prosto do domu.
+                        </div>
+                    </div>
+                    <div class="dd-val">
+                        <span class="dd-val__icon">↩</span>
+                        <div class="dd-val__label">30 dni na zwrot</div>
+                        <div class="dd-val__desc">Prosty proces, środki wracają do 14 dni od weryfikacji przesyłki
+                            zwrotnej.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLLECTIONS -->
+        <section class="dd-section dd-section--ecru">
+            <div class="dd-container">
+                <div class="dd-section-head">
+                    <h2>Trzy kolekcje. Jeden trafiony prezent.</h2>
+                    <p>Wybierz styl, który pasuje do Twojego taty.</p>
+                </div>
+                <div class="dd-coll-grid">
+                    <a href="/collections/humor-weekendowy" class="dd-coll-card">
+                        <div class="dd-coll-card__num">Kolekcja · 01</div>
+                        <div class="dd-coll-card__title">Humor Weekendowy</div>
+                        <div class="dd-coll-card__desc">Hasła z lekką ironią i codziennym humorem taty. Idealne na
+                            szybki zakup i social media share.</div>
+                        <span class="dd-coll-card__link">Sprawdź kolekcję →</span>
+                    </a>
+                    <a href="/collections/hobby-i-garaz" class="dd-coll-card">
+                        <div class="dd-coll-card__num">Kolekcja · 02</div>
+                        <div class="dd-coll-card__title">Hobby i Garaż</div>
+                        <div class="dd-coll-card__desc">Motoryzacja, wędkarstwo, grill, majsterkowanie. Mocny komunikat
+                            dla aktywnego taty.</div>
+                        <span class="dd-coll-card__link">Sprawdź kolekcję →</span>
+                    </a>
+                    <a href="/collections/szacunek-i-patriotyzm" class="dd-coll-card">
+                        <div class="dd-coll-card__num">Kolekcja · 03</div>
+                        <div class="dd-coll-card__title">Szacunek i Patriotyzm</div>
+                        <div class="dd-coll-card__desc">Minimalistyczny design, sentymentalny przekaz, polska duma bez
+                            przesady.</div>
+                        <span class="dd-coll-card__link">Sprawdź kolekcję →</span>
+                    </a>
+                </div>
+                <div class="dd-cta-center">
+                    <a href="/pages/o-nas" class="dd-btn dd-btn--navy">Poznaj naszą historię →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BESTSELLERS -->
+        <section class="dd-section dd-section--white">
+            <div class="dd-container">
+                <div class="dd-section-head">
+                    <h2>Top 6 Bestsellerów</h2>
+                    <p>Najczęściej wybierane przez dorosłe dzieci, najchętniej noszone przez ojców.</p>
+                </div>
+                <div class="dd-prod-grid">
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Koszulka Oversize</div>
+                        <div class="dd-prod-card__name">Nie krzyczę, tylko testuję zasięg ojcowskiego głosu</div>
+                        <div class="dd-prod-card__price">69 zł <span class="dd-prod-card__old">89 zł</span></div>
+                        <a href="/products/nie-krzycze-tylko-testuje-zasieg-ojcowskiego-glosu"
+                            class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                    </div>
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Bluza Hoodie</div>
+                        <div class="dd-prod-card__name">Weekendowy patch: ryby, kiełbasa, święty spokój</div>
+                        <div class="dd-prod-card__price">89 zł <span class="dd-prod-card__old">109 zł</span></div>
+                        <a href="/products/weekendowy-patch-ryby-kielbasa-swiety-spokoj"
+                            class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                    </div>
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Koszulka Klasyczna</div>
+                        <div class="dd-prod-card__name">Rocznik ojca: jakość, której się nie podrabia</div>
+                        <div class="dd-prod-card__price">59 zł <span class="dd-prod-card__old">79 zł</span></div>
+                        <a href="/products/rocznik-ojca-jakosc-ktorej-sie-nie-podrabia"
+                            class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                    </div>
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Longsleeve</div>
+                        <div class="dd-prod-card__name">Silnik, spokój, Polska droga</div>
+                        <div class="dd-prod-card__price">79 zł <span class="dd-prod-card__old">99 zł</span></div>
+                        <a href="/products/silnik-spokoj-polska-droga" class="dd-btn dd-btn--navy dd-btn--sm">Kup
+                            teraz</a>
+                    </div>
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Bluza Hoodie</div>
+                        <div class="dd-prod-card__name">Ojcowska duma. Polska robota.</div>
+                        <div class="dd-prod-card__price">89 zł <span class="dd-prod-card__old">109 zł</span></div>
+                        <a href="/products/ojcowska-duma-polska-robota" class="dd-btn dd-btn--navy dd-btn--sm">Kup
+                            teraz</a>
+                    </div>
+                    <div class="dd-prod-card">
+                        <div class="dd-prod-card__type">Koszulka Oversize</div>
+                        <div class="dd-prod-card__name">Nie idealny. Niezastąpiony. Tata.</div>
+                        <div class="dd-prod-card__price">69 zł <span class="dd-prod-card__old">89 zł</span></div>
+                        <a href="/products/nie-idealny-niezastapiony-tata" class="dd-btn dd-btn--navy dd-btn--sm">Kup
+                            teraz</a>
+                    </div>
+                </div>
+                <div class="dd-cta-center">
+                    <a href="/collections/all" class="dd-btn dd-btn--red">Zobacz wszystkie produkty →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA STRIP -->
+        <section class="dd-cta">
+            <h2>Dzień Ojca, urodziny, weekendowa niespodzianka.</h2>
+            <p>Zamów dziś, wybierz rozmiar, zapłać BLIK-iem. Szybka realizacja – prezent trafi na czas.</p>
+            <a href="/collections/bestsellers" class="dd-btn dd-btn--white">Zamów teraz →</a>
+        </section>
+
+    </div>
+    <!-- END DOM I DUMA HOMEPAGE -->
+</body>
+
+</html>

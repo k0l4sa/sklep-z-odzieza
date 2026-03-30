@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humor Weekendowy – Koszulki i Bluzy z Humorem dla Taty | Dom i Duma</title>
+    <meta name="description"
+        content="Kolekcja Humor Weekendowy od Dom i Duma – premium koszulki i bluzy z humorem dla taty. Idealny prezent na Dzień Ojca i urodziny. BLIK, szybka realizacja Printful EU." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --dd-navy: #0F1E2E;
+            --dd-ecru: #F4F1EA;
+            --dd-carmine: #C1121F;
+            --dd-steel: #6F7A85;
+            --dd-brass: #D4A017;
+        }
+
+        .dd {
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--dd-navy);
+        }
+
+        .dd-coll-hero {
+            background: var(--dd-navy);
+            padding: 72px 24px 56px;
+            text-align: center;
+        }
+
+        .dd-coll-hero__num {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--dd-brass);
+            border: 1px solid rgba(212, 160, 23, 0.35);
+            padding: 5px 14px;
+            border-radius: 2px;
+            margin-bottom: 20px;
+        }
+
+        .dd-coll-hero h1 {
+            font-size: clamp(26px, 4vw, 46px);
+            font-weight: 800;
+            color: #fff;
+            max-width: 620px;
+            margin: 0 auto 16px;
+        }
+
+        .dd-coll-hero p {
+            font-size: 16px;
+            color: rgba(244, 241, 234, 0.78);
+            max-width: 480px;
+            margin: 0 auto;
+            line-height: 1.72;
+        }
+
+        .dd-intro {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 56px 24px 32px;
+        }
+
+        .dd-intro h2 {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .dd-intro p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .dd-match {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin: 24px 0 0;
+        }
+
+        .dd-match li {
+            background: #fff;
+            border-radius: 6px;
+            padding: 13px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            border-left: 3px solid var(--dd-brass);
+        }
+
+        .dd-products {
+            background: #fff;
+            padding: 56px 24px;
+        }
+
+        .dd-products h2 {
+            text-align: center;
+            font-size: clamp(20px, 3vw, 30px);
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .dd-products .dd-sub {
+            text-align: center;
+            color: var(--dd-steel);
+            font-size: 15px;
+            margin-bottom: 36px;
+        }
+
+        .dd-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 18px;
+            max-width: 980px;
+            margin: 0 auto 36px;
+        }
+
+        .dd-card {
+            background: var(--dd-ecru);
+            border-radius: 6px;
+            padding: 24px 20px;
+            border: 1px solid #E4E0D8;
+            transition: box-shadow 0.2s;
+        }
+
+        .dd-card:hover {
+            box-shadow: 0 5px 18px rgba(15, 30, 46, 0.09);
+        }
+
+        .dd-card__cat {
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--dd-steel);
+            margin-bottom: 9px;
+        }
+
+        .dd-card__name {
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 11px;
+            min-height: 42px;
+        }
+
+        .dd-card__price {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--dd-carmine);
+            margin-bottom: 14px;
+        }
+
+        .dd-card__old {
+            font-size: 13px;
+            color: var(--dd-steel);
+            text-decoration: line-through;
+            margin-left: 6px;
+        }
+
+        .dd-btn {
+            display: inline-block;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: opacity 0.2s, background 0.2s;
+        }
+
+        .dd-btn--sm {
+            font-size: 12px;
+            padding: 10px 22px;
+            letter-spacing: 0.08em;
+        }
+
+        .dd-btn--navy {
+            background: var(--dd-navy);
+            color: var(--dd-ecru);
+        }
+
+        .dd-btn--navy:hover {
+            background: #1a2f44;
+        }
+
+        .dd-btn--red {
+            background: var(--dd-carmine);
+            color: #fff;
+            padding: 15px 36px;
+            font-size: 15px;
+        }
+
+        .dd-btn--red:hover {
+            opacity: 0.87;
+        }
+
+        .dd-cta-center {
+            text-align: center;
+        }
+
+        .dd-strip {
+            background: var(--dd-carmine);
+            padding: 60px 24px;
+            text-align: center;
+        }
+
+        .dd-strip h2 {
+            font-size: clamp(18px, 2.8vw, 28px);
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .dd-strip p {
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 15px;
+            margin-bottom: 26px;
+        }
+
+        .dd-btn--white {
+            background: #fff;
+            color: var(--dd-carmine);
+            padding: 14px 34px;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        @media (max-width: 768px) {
+            .dd-coll-hero {
+                padding: 52px 20px 40px;
+            }
+
+            .dd-intro {
+                padding: 40px 20px 24px;
+            }
+
+            .dd-intro p {
+                font-size: 15px;
+            }
+
+            .dd-match {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .dd-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+
+            .dd-card {
+                padding: 18px 14px;
+            }
+
+            .dd-card__name {
+                font-size: 14px;
+                min-height: unset;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .dd-match {
+                grid-template-columns: 1fr;
+            }
+
+            .dd-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ============================================================
+     DOM I DUMA – KOLEKCJA: HUMOR WEEKENDOWY
+     Shopify: Online Store → Pages lub Custom HTML
+     Link URL: /pages/humor-weekendowy
+     ============================================================ -->
+    <div class="dd">
+
+        <section class="dd-coll-hero">
+            <p class="dd-coll-hero__num">Kolekcja · 01</p>
+            <h1>Humor Weekendowy</h1>
+            <p>Hasła z lekką ironią i codziennym humorem taty. Bez przerysowania. Tata naprawdę to założy.</p>
+        </section>
+
+        <div class="dd-intro">
+            <h2>Dla tatusiów, którzy do każdej sytuacji mają odpowiedź</h2>
+            <p>Są ojcowie, którzy do każdej sytuacji mają odpowiedź. Zazwyczaj jedną. I zazwyczaj działa. Kolekcja
+                <strong>Humor Weekendowy</strong> to hasła z lekką ironią i codziennym humorem ojca – bez przesady.
+                Każdy wzór jest napisany tak, żeby tata naprawdę to założył. Nie tylko przy grillu. Też w sobotni
+                poranek, na spacer z psem, do sklepu.</p>
+            <ul class="dd-match">
+                <li>🎤 Ma tekst na każdą sytuację</li>
+                <li>☀️ Traktuje weekend poważniej niż tydzień pracy</li>
+                <li>🔥 Robi najlepszego grilla w okolicy – wszyscy o tym wiedzą</li>
+                <li>📱 Nie scrolluje problemów – on je naprawia</li>
+            </ul>
+        </div>
+
+        <section class="dd-products">
+            <h2>Bestsellery kolekcji</h2>
+            <p class="dd-sub">Najchętniej wybierane przez dorosłe dzieci – i najczęściej noszone przez tatusiów.</p>
+            <div class="dd-grid">
+                <div class="dd-card">
+                    <div class="dd-card__cat">Koszulka Oversize</div>
+                    <div class="dd-card__name">Nie krzyczę, tylko testuję zasięg ojcowskiego głosu</div>
+                    <div class="dd-card__price">69 zł <span class="dd-card__old">89 zł</span></div>
+                    <a href="/products/nie-krzycze-tylko-testuje-zasieg-ojcowskiego-glosu"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Bluza Hoodie</div>
+                    <div class="dd-card__name">Weekendowy patch: ryby, kiełbasa, święty spokój</div>
+                    <div class="dd-card__price">89 zł <span class="dd-card__old">109 zł</span></div>
+                    <a href="/products/weekendowy-patch-ryby-kielbasa-swiety-spokoj"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Koszulka Oversize</div>
+                    <div class="dd-card__name">Mój tata nie scrolluje problemów, on je naprawia</div>
+                    <div class="dd-card__price">69 zł <span class="dd-card__old">89 zł</span></div>
+                    <a href="/products/moj-tata-nie-scrolluje-problemow-on-je-naprawia"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+                <div class="dd-card">
+                    <div class="dd-card__cat">Koszulka Klasyczna</div>
+                    <div class="dd-card__name">Plan na sobotę: grill, śmiech, zero dramatów</div>
+                    <div class="dd-card__price">59 zł <span class="dd-card__old">79 zł</span></div>
+                    <a href="/products/plan-na-sobote-grill-smiech-zero-dramatow"
+                        class="dd-btn dd-btn--navy dd-btn--sm">Kup teraz</a>
+                </div>
+            </div>
+            <div class="dd-cta-center">
+                <a href="/collections/humor-weekendowy" class="dd-btn dd-btn--red">Zobacz całą kolekcję →</a>
+            </div>
+        </section>
+
+        <section class="dd-strip">
+            <h2>Płatność BLIK-iem. Realizacja 2–5 dni. 30 dni na zwrot.</h2>
+            <p>Prezent bez ryzyka. Szybko, prosto, na czas.</p>
+            <a href="/collections/bestsellers" class="dd-btn dd-btn--white">Zamów teraz →</a>
+        </section>
+
+    </div>
+    <!-- END HUMOR WEEKENDOWY -->
+</body>
+
+</html>
